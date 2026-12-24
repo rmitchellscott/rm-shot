@@ -103,6 +103,10 @@ This builds both architectures:
 - `rm-shot-aarch64.so` - For reMarkable Paper Pro
 - `rm-shot-armv7.so` - For reMarkable 2
 
+### Support
+
+For bug reports, feature requests, and questions, go to [support.scottlabs.io/p/rm-shot](https://support.scottlabs.io/p/rm-shot).
+
 ### License
 
 Copyright (C) 2025 Mitchell Scott
